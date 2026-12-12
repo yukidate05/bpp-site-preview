@@ -776,24 +776,46 @@ input,select,textarea,button{font-family:inherit}
 
 <!-- ================= CHRISTIAN ================= -->
 <sc-if value="{{ isChristian }}" hint-placeholder-val="{{ false }}">
-  <section style="background:var(--deep-red-gradient);color:#fff;padding:clamp(56px,8vw,112px) clamp(20px,5vw,64px)">
-    <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:clamp(36px,5vw,72px);align-items:center">
-    <div>
-      <div style="font-size:12px;color:var(--pale-rose);letter-spacing:.08em"><a href="#/practice" style="color:var(--pale-rose)">コース一覧</a> ／ クリスチャン婚活</div>
-      <div style="margin-top:28px;font:600 13px/1 'Cormorant Garamond',serif;letter-spacing:.24em;color:var(--pale-rose);text-transform:uppercase">Christian Matchmaking</div>
-      <h1 style="margin:22px 0 0;font-family:'Shippori Mincho',serif;font-weight:600;font-size:clamp(34px,5.2vw,68px);line-height:1.35">信仰を、<br>ふたりの土台に。</h1>
-      <p style="margin:28px 0 0;font-size:clamp(15px,1.3vw,17px);line-height:2.05;color:var(--ivory);max-width:680px">クリスチャン婚活は、キリスト教の信仰をお持ちの方のための結婚相談です。代表の伊達自身もクリスチャンとして、価値観の深いところで通じ合えるご縁を、一件ずつお結びします。</p>
-      <div style="margin-top:36px;display:flex;flex-wrap:wrap;gap:12px">
+  <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+  <section style="position:relative;overflow:hidden;color:#fff;min-height:clamp(620px,86vh,880px);display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(28px,3vw,40px) clamp(20px,5vw,64px) clamp(48px,6vw,80px);background:var(--deep-red)">
+    <img src="assets/christian-image1.webp" alt="木の十字架が掛かる明るい部屋で、ギターとキーボードを弾きながら笑顔で歌う男女" style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 28%">
+    <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(120,8,18,.97) 0%,rgba(150,14,26,.9) 30%,rgba(163,18,28,.45) 50%,rgba(163,18,28,0) 64%)"></div>
+    <span style="position:absolute;right:20px;top:16px;z-index:2;font:11px ui-monospace,Menlo,monospace;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7)">写真：生成AI画像</span>
+    <div style="position:relative;z-index:1;max-width:1200px;width:100%;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:end">
+      <div>
+        <div style="font-size:12px;color:var(--pale-rose);letter-spacing:.08em"><a href="#/practice" style="color:var(--pale-rose)">コース一覧</a> ／ クリスチャン婚活</div>
+        <div style="margin-top:22px;font:600 13px/1 'Cormorant Garamond',serif;letter-spacing:.24em;color:var(--pale-rose);text-transform:uppercase">Christian Matchmaking</div>
+        <h1 style="margin:20px 0 0;font-family:'Shippori Mincho',serif;font-weight:600;font-size:clamp(40px,5.2vw,72px);line-height:1.3;text-shadow:0 2px 16px rgba(60,4,10,.35)">信仰を、<br>ふたりの土台に。</h1>
+      </div>
+      <div>
+        <p style="margin:0;font-size:clamp(15px,1.25vw,17px);line-height:2.05;color:var(--ivory)">クリスチャン婚活は、キリスト教の信仰をお持ちの方のための結婚相談です。代表の伊達自身もクリスチャンとして、価値観の深いところで通じ合えるご縁を、一件ずつお結びします。</p>
+        <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px">
         <a href="#/contact" style="display:inline-flex;gap:14px;background:#fff;color:var(--deep-red);padding:17px 30px;font-size:15px;letter-spacing:.08em" style-hover="background:var(--pale-rose);color:var(--deep-red)">クリスチャン婚活の相談を予約する →</a>
-        <a href="#/fees" style="display:inline-flex;gap:14px;border:1px solid rgba(255,255,255,.6);color:#fff;padding:16px 28px;font-size:15px;letter-spacing:.08em" style-hover="background:#fff;color:var(--deep-red)">ご相談の流れ・必要書類</a>
+        <a href="#/fees" style="display:inline-flex;gap:14px;border:1px solid rgba(255,255,255,.7);color:#fff;padding:16px 28px;font-size:15px;letter-spacing:.08em" style-hover="background:#fff;color:var(--deep-red)">ご相談の流れ・必要書類</a>
+      </div>
       </div>
     </div>
-    <div style="position:relative;overflow:hidden;aspect-ratio:3/2;box-shadow:0 24px 48px rgba(60,6,10,.35)">
-      <img src="assets/christian-image1.webp" alt="木の十字架が掛かる明るい部屋で、ギターとキーボードを弾きながら笑顔で歌う男女" style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%">
-      <span style="position:absolute;left:20px;bottom:16px;z-index:2;font:12px ui-monospace,Menlo,monospace;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7)">写真：生成AI画像</span>
+  </section>
+  </sc-if>
+  <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+  <section style="background:var(--deep-red-gradient);color:#fff">
+    <div style="position:relative;aspect-ratio:4/3;overflow:hidden">
+      <img src="assets/christian-image1.webp" alt="木の十字架が掛かる明るい部屋で、ギターとキーボードを弾きながら笑顔で歌う男女" style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%">
+      <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(163,18,28,1) 0%,rgba(163,18,28,.55) 22%,rgba(163,18,28,0) 48%)"></div>
+      <span style="position:absolute;right:20px;top:16px;z-index:2;font:11px ui-monospace,Menlo,monospace;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7)">写真：生成AI画像</span>
     </div>
+    <div style="padding:8px 20px 56px">
+      <div style="font-size:12px;color:var(--pale-rose);letter-spacing:.08em"><a href="#/practice" style="color:var(--pale-rose)">コース一覧</a> ／ クリスチャン婚活</div>
+      <div style="margin-top:22px;font:600 13px/1 'Cormorant Garamond',serif;letter-spacing:.24em;color:var(--pale-rose);text-transform:uppercase">Christian Matchmaking</div>
+      <h1 style="margin:18px 0 0;font-family:'Shippori Mincho',serif;font-weight:600;font-size:34px;line-height:1.35">信仰を、<br>ふたりの土台に。</h1>
+      <p style="margin:22px 0 0;font-size:15px;line-height:2.05;color:var(--ivory)">クリスチャン婚活は、キリスト教の信仰をお持ちの方のための結婚相談です。代表の伊達自身もクリスチャンとして、価値観の深いところで通じ合えるご縁を、一件ずつお結びします。</p>
+      <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px">
+        <a href="#/contact" style="display:inline-flex;gap:14px;background:#fff;color:var(--deep-red);padding:17px 30px;font-size:15px;letter-spacing:.08em" style-hover="background:var(--pale-rose);color:var(--deep-red)">クリスチャン婚活の相談を予約する →</a>
+        <a href="#/fees" style="display:inline-flex;gap:14px;border:1px solid rgba(255,255,255,.7);color:#fff;padding:16px 28px;font-size:15px;letter-spacing:.08em" style-hover="background:#fff;color:var(--deep-red)">ご相談の流れ・必要書類</a>
+      </div>
     </div>
   </section>
+  </sc-if>
   <section style="padding:clamp(64px,8vw,112px) clamp(20px,5vw,64px)">
     <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(32px,6vw,96px)">
       <div>
